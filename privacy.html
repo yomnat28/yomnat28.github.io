@@ -1,20 +1,103 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy Policy</title><link rel="stylesheet" href="style.css"></head><body><div class="wrap">
-<h1>Privacy Policy</h1><p class="muted">Last updated: <span id="date"></span></p>
-<p>This privacy policy applies to the Android apps (<b class="apps">our apps</b>) made by <b class="dev">the developer</b> ("we"). Our apps are free games.</p>
-<h2>Information we collect</h2>
-<p>We do not ask for your name, email, phone number or any account. Your game progress (levels, coins, settings) is saved only on your device.</p>
-<h2>Advertising (Google AdMob)</h2>
-<p>Our apps show ads from Google AdMob. Google may collect and use information such as your device's advertising ID, IP address, approximate location, device information and how you interact with ads, to show ads, measure them and prevent fraud. Learn more: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. You can reset or delete your advertising ID or opt out of personalised ads in your Android settings (Settings &gt; Google &gt; Ads / Privacy &gt; Ads). Users in the EEA, UK and Switzerland are asked for consent before personalised ads are shown.</p>
-<h2>Third-party services</h2><ul><li><a href="https://policies.google.com/privacy">Google Play Services</a></li><li><a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></li></ul>
-<h2>Children</h2><p>Our apps are not directed at children under 13, and we do not knowingly collect personal information from children.</p>
-<h2>Data deletion</h2><p>All game data is stored on your device. Uninstalling the app deletes it. For any question, email us and we will reply.</p>
-<h2>Changes</h2><p>We may update this policy. Changes are posted on this page.</p>
-<h2>Contact</h2><p>Email: <a class="mail" href="#">email</a></p>
-<p><a href="index.html">Back</a></p></div>
-<script>
-document.getElementById('date').textContent=new Date(document.lastModified).toISOString().slice(0,10);
-fetch('site.json').then(r=>r.json()).then(s=>{document.querySelectorAll('.dev').forEach(e=>e.textContent=s.developerName);
-document.querySelectorAll('.apps').forEach(e=>e.textContent=s.apps.map(a=>a.name).join(', '));
-document.querySelectorAll('.mail').forEach(e=>{e.textContent=s.email;e.href='mailto:'+s.email})});
-</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Color Sort Mania</title>
+<style>
+  :root { --bg:#ffffff; --fg:#1d2433; --muted:#5b6578; --card:#f4f6fb; --line:#dfe4ee; --accent:#2f6df6; --mark:#fff3b0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0e1330; --fg:#e8ecf7; --muted:#a4adc4; --card:#171d40; --line:#2a3262; --accent:#7aa2ff; --mark:#5a4a00; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 18px 60px; }
+  h1 { font-size: 1.9rem; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 30px 0 8px; padding-top: 6px; border-top: 1px solid var(--line); }
+  p, li { color: var(--fg); }
+  .meta { color: var(--muted); margin: 0 0 18px; }
+  .summary { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; }
+  .summary ul { margin: 6px 0 0; padding-left: 20px; }
+  a { color: var(--accent); }
+  mark { background: var(--mark); color: inherit; padding: 0 4px; border-radius: 4px; }
+  .table-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; min-width: 520px; }
+  th, td { text-align: left; border: 1px solid var(--line); padding: 8px 10px; vertical-align: top; }
+  th { background: var(--card); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Game: <strong>Color Sort Mania</strong> (Android) &nbsp;|&nbsp; Effective date: December 10, 2026</p>
+
+  <div class="summary">
+    <strong>The short version</strong>
+    <ul>
+      <li>There is no account, no sign-up and no email needed to play.</li>
+      <li>Your progress, coins, name and settings stay <strong>on your phone</strong>. We do not receive them.</li>
+      <li>The game shows ads through Google AdMob. Google may use your device's advertising ID for this (see section 3).</li>
+      <li>Reminders are created on your phone. We do not run a notification server.</li>
+      <li>The game is not directed to children under 13.</li>
+    </ul>
+  </div>
+
+  <h2>1. Who we are</h2>
+  <p>This game is published by Tanmoy Sinha ("we", "us"). If you have any question about this policy, write to <a href="mailto:yomnat28@gmail.com">yomnat28@gmail.com</a>.</p>
+
+  <h2>2. Information stored on your device</h2>
+  <p>To let you play, the game saves the following information in the app's private storage on your phone:</p>
+  <ul>
+    <li>Game progress: levels, stars, coins, unlocked skins, daily streak, quests, achievements, chest and spin timers.</li>
+    <li>Your profile: the nickname and avatar you choose, your language, and your settings (sound, vibration, reminders, color-blind mode, reduced effects).</li>
+    <li>Scores in the local Hall of Fame, your Pass &amp; Play nicknames, and your challenge and invite codes.</li>
+  </ul>
+  <p>This information is <strong>not sent to us or to any server</strong>. The nickname you enter should not be your real full name; please do not enter personal information in it. You can erase everything at any time with "Reset progress" or "Delete my data" in the game's Settings, or by uninstalling the app.</p>
+
+  <h2>3. Advertising (Google AdMob)</h2>
+  <p>The game is free and shows banner, interstitial (full-screen) and rewarded ads provided by Google AdMob. To show, measure and secure these ads, Google and its partners may collect and use information from your device, such as your advertising ID, IP address, device and app information, and how you interact with ads. We do not receive this information in a form that identifies you.</p>
+  <ul>
+    <li>In the European Economic Area, the United Kingdom and other regions that require it, the game shows a consent form (Google's User Messaging Platform) before personalized ads are used. You can choose your options there.</li>
+    <li>You can reset your advertising ID or opt out of ads personalization in your Android phone settings (usually Settings &gt; Privacy &gt; Ads).</li>
+    <li>More information: <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a>.</li>
+  </ul>
+
+  <h2>4. Settings file from our website</h2>
+  <p>To let us change simple game settings without an app update (for example, how often ads appear, special events, announcements and reminder texts), the game may download a small settings file (<code>config.json</code>) from yomnat28.github.io. This file is the same for everyone and contains no personal data. As with any web request, the website host may technically see your IP address and the time of the request in its server logs. We do not use this to identify you.</p>
+
+  <h2>5. Notifications (daily reminders)</h2>
+  <p>If you allow notifications, the game schedules daily reminders on your phone (by default one in the morning and one in the evening). They are created and shown locally by your phone; no data about you is sent anywhere. You can switch reminders off in the game's Settings or in your phone's notification settings.</p>
+
+  <h2>6. Sharing, invites and challenges</h2>
+  <p>Sharing is always started by you. When you tap Share, Invite or Challenge, the game opens Android's share menu with a text, a picture of your score card or a code. What you share goes to the app and the person you choose (for example WhatsApp); we do not receive it. Invite and challenge codes contain game information such as your nickname, score and level, so share them only with people you want to see that.</p>
+  <p>Multiplayer ("Pass &amp; Play") and the Hall of Fame work on your phone only. Nicknames of other players are typed in by you and are stored only on your phone.</p>
+
+  <h2>7. Permissions</h2>
+  <table>
+    <tr><th>Permission</th><th>Why</th></tr>
+    <tr><td>Internet and network state</td><td>To load ads and the settings file in section 4. The game itself works offline.</td></tr>
+    <tr><td>Notifications (Android 13 and newer)</td><td>To show the daily reminders you agreed to.</td></tr>
+    <tr><td>Advertising ID</td><td>Used by Google AdMob as described in section 3.</td></tr>
+  </table>
+
+  <h2>8. Children</h2>
+  <p>The game is not directed to children under 13 and we do not knowingly collect personal information from children. If you are a parent or guardian and believe a child has entered personal information in the game, please contact us (section 1) and tell the child to use "Delete my data" in Settings.</p>
+
+  <h2>9. How long we keep data and how to delete it</h2>
+  <p>Because the game's data stays on your phone, it is kept until you delete it: use "Reset progress" or "Delete my data" in Settings, clear the app's storage in Android settings, or uninstall the game. Data held by Google for ads is controlled by Google (see section 3).</p>
+
+  <h2>10. Your rights</h2>
+  <p>Depending on where you live (for example the EEA, UK, India or California), you may have rights to access, correct or delete personal data and to withdraw consent. We do not hold personal data about you, but you can contact us at any time (section 1) and we will help as far as we can. For data held by Google, use Google's own privacy tools.</p>
+
+  <h2>11. Security</h2>
+  <p>Game data lives in your app's private storage, protected by Android. No method is perfectly secure, so please keep your phone protected with a screen lock and do not share your backup or challenge codes with people you do not trust.</p>
+
+  <h2>12. Changes to this policy</h2>
+  <p>If we change how the game works (for example by adding accounts, online leaderboards or analytics), we will update this page and the effective date above before the change goes live.</p>
+
+  <h2>13. Contact</h2>
+  <p>Tanmoy Sinha<br>
+  Email: <a href="mailto:yomnat28@gmail.com">yomnat28@gmail.com</a></p>
+</main>
+</body>
+</html>
